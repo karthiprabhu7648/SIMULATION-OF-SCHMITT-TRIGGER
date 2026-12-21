@@ -18,6 +18,8 @@
 
 
 ## SIMULATION OUTPUT:
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 1 55 45 PM" src="https://github.com/user-attachments/assets/7278269d-0d06-4f09-9253-06ba328b6e92" />
+
 
 
 
